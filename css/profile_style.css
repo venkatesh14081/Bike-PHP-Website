@@ -1,0 +1,101 @@
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298); 
+    height: 100vh;
+    display: flex;
+    flex-direction: column;   /* Full-page sections */
+    align-items: center;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+.btn-logout {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #ff3d00;
+    color: #fff;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: background 0.3s ease;
+}
+.btn-logout:hover {
+    background-color: #d32f2f;
+}
+
+/* Main Container */
+.profile-container {
+    width: 100%;           /* Full width */
+    max-width: 1000px;     /* Limits width on large screens */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;             /* Spacing between sections */
+}
+
+/* Section Styling */
+.section {
+    background: rgba(255, 255, 255, 0.15); /* Glassmorphism Effect */
+    backdrop-filter: blur(12px);           
+    -webkit-backdrop-filter: blur(12px);   
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;                /* Full width */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.section h3 {
+    color: #fff;
+    margin-bottom: 15px;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 10px;
+}
+
+/* Profile & Order Details */
+.profile-details p,
+.order-details p {
+    margin: 5px 0;
+    color: #fff;
+}
+
+/* Status Notification */
+.status-notify {
+    background-color: #ffc107;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Password Change */
+.password-change input,
+.password-change button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.password-change button {
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.password-change button:hover {
+    background-color: #388e3c;
+}

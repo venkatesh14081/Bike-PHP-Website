@@ -1,0 +1,31 @@
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298); 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.admin-container {
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 800px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #fff;
+    text-align: center;
+}
+
+.success { background-color: #28a745; padding: 10px; border-radius: 5px; text-align: center; }
+.error { background-color: #dc3545; padding: 10px; border-radius: 5px; text-align: center; }
